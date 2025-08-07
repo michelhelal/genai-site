@@ -1,0 +1,121 @@
+/* GenAI Data Site CSS */
+/* Aplicamos la fuente y colores base definidos en la guía de estilo */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f8fa; /* Fondo Gris muy claro */
+    color: #27272a; /* Texto Principal Gris oscuro/Zinc */
+    margin: 0;
+}
+
+/* --- HEADER CON ALTURA CONTROLADA POR PADDING --- */
+.hero-header {
+    position: relative; 
+    width: 100%;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    display: flex; 
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden; 
+}
+
+.hero-background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: 1; 
+}
+
+.hero-title-container {
+    position: relative; 
+    z-index: 2;
+    background-color: rgba(39, 39, 42, 0.75); 
+    backdrop-filter: blur(5px); 
+    padding: 1.5rem 2rem 1.5rem 5%; 
+    border-radius: 0 1rem 1rem 0; 
+    max-width: 60%;
+}
+
+.hero-title-container h1 {
+    font-size: 2.5rem; 
+    font-weight: 800; 
+    line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+    .hero-header {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+    .hero-title-container h1 {
+        font-size: 3.75rem; 
+    }
+    .hero-title-container {
+         padding: 2rem 3rem 2rem 10%;
+    }
+}
+
+.powered-by-container {
+    margin-top: 1rem;
+    font-size: 1.125rem; 
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.gemini-gradient-text {
+    background: linear-gradient(to right, #4285F4, #DB4437);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    font-weight: 700; 
+}
+/* --- FIN DEL HEADER --- */
+
+.peya-gradient-text {
+    background: linear-gradient(to right, #E30074, #F47721);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 1.25rem;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    transition: all 0.3s ease-in-out;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.peya-button {
+    background-color: #db2777;
+    color: white;
+    font-weight: 700;
+    border-radius: 9999px;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s ease-in-out;
+    display: inline-block;
+    text-align: center;
+}
+
+.peya-button:hover {
+    background-color: #a31d58;
+    transform: scale(1.05);
+}
+
+.prompt-box {
+    background-color: #fdf2f8;
+    border-left: 4px solid #db2777;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
